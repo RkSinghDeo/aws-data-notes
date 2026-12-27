@@ -4,4 +4,4 @@ repository:
   description: "Short, tested notes on AWS data engineering problems: Redshift, Glue, Iceberg, Athena, Bedrock and more. One problem and fix per note."
   homepage: https://rksinghdeo.github.io
   topics: aws, data-engineering, redshift, amazon-bedrock, til
-  private: true
+  private: false
